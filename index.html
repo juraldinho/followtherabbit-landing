@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Follow the Rabbit — Туры по Узбекистану</title>
   <meta name="description" content="Приём туристов в Узбекистане: Самарканд, Бухара, Хива, Ташкент. Трансфер, гиды, отели. Быстрая заявка в Telegram." />
+  <link rel="canonical" href="https://followtherabbit.uz/" />
 
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -61,7 +62,7 @@
     .wrap{
       max-width: 980px;
       margin: 0 auto;
-      padding: 14px 14px 92px;
+      padding: 14px 14px 24px;
       position: relative;
     }
 
@@ -408,8 +409,8 @@
     .topbar-center{
     flex-direction: column;
     align-items: center;
-    gap: 14px;
-    padding: 18px 14px 16px;
+    gap: 10px;
+    padding: 12px 12px 12px;
     border-radius: 22px;
     }
 
@@ -419,8 +420,8 @@
     }
 
     .logo-big{
-    width: 110px;
-    height: 110px;
+    width: 64px;
+    height: 64px;
     box-shadow: 0 0 0 4px rgba(231,192,106,.35),
                 0 20px 40px rgba(0,0,0,.45);
     }
@@ -428,6 +429,7 @@
     .center-text{
     text-align: center;
     }
+    .center-text b, .center-text span{max-width: none;}
 
     .center-text b{
     font-size: 20px;
@@ -480,7 +482,7 @@
 
 <header class="topbar topbar-center">
     <div class="brand big-brand">
-        <img class="logo logo-big" src="logo.png" alt="Follow the Rabbit logo" />
+        <img class="logo logo-big" src="logo.webp" width="140" height="140" alt="Follow the Rabbit logo" />
         <div class="brand-text center-text">
             <b>Follow the Rabbit</b>
             <span>Туры по Узбекистану</span>
@@ -496,15 +498,6 @@
 </header>
 
     <section class="hero">
-        <h1 style="
-            text-align:center;
-            margin-bottom:10px;
-            font-size:28px;
-            letter-spacing:-.5px;
-        ">
-            Туры по Узбекистану
-        </h1>
-
       <div class="hero-inner">
         <div>
           <div class="tag">🐇 Следуй за кроликом и окажешься в “стране чудес”</div>
@@ -550,12 +543,12 @@
     <section class="section" id="tours">
       <div class="head">
         <h2>Популярные туры</h2>
-        <p>Минимум текста — максимум ясности. Цены поставь “от …” и уточняй после заявки.</p>
+        <p>Стоимость считаем под ваши даты, количество людей и уровень отелей.</p>
       </div>
 
       <div class="grid">
         <div class="tour">
-          <div class="img" style="background-image:url('khiva.png'); background-size:cover; background-position:center;"></div>
+          <div class="img" style="background-image:url('khiva.webp'); background-size:cover; background-position:center;"></div>
           <div class="body">
             <div class="badges">
               <span class="badge">3 дня</span>
@@ -571,7 +564,7 @@
         </div>
 
         <div class="tour">
-          <div class="img" style="background-image:url('samarkand.png'); background-size:cover; background-position:center;"></div>
+          <div class="img" style="background-image:url('samarkand.webp'); background-size:cover; background-position:center;"></div>
           <div class="body">
             <div class="badges">
               <span class="badge">5–7 дней</span>
@@ -587,7 +580,7 @@
         </div>
 
         <div class="tour">
-          <div class="img" style="background-image:url('bukhara.png'); background-size:cover; background-position:center;"></div>
+          <div class="img" style="background-image:url('bukhara.webp'); background-size:cover; background-position:center;"></div>
           <div class="body">
             <div class="badges">
               <span class="badge">7–10 дней</span>
@@ -607,7 +600,6 @@
     <section class="section" id="why">
       <div class="head">
         <h2>Почему мы</h2>
-        <p>Коротко: чтобы человек понял ценность за 5 секунд.</p>
       </div>
 
       <div class="grid cols3">
@@ -665,7 +657,7 @@
             </div>
             <div>
               <label for="phone">Телефон</label>
-              <input id="phone" name="phone" placeholder="+7..." required />
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Номер с кодом страны, можно WhatsApp" required />
             </div>
           </div>
 
@@ -710,7 +702,7 @@
             <a class="btn primary" id="tgBox" href="#" rel="noopener">Перейти в Telegram</a>
           </div>
           <div style="margin-top:12px; color:var(--muted); font-size:12.5px; line-height:1.55">
-            Instagram: @followtherabbittour<br/>
+            Instagram: <a href="https://instagram.com/followtherabbittour" target="_blank" rel="noopener" style="text-decoration:underline">@followtherabbittour</a><br/>
             Город: Самарканд, Узбекистан
           </div>
         </div>
@@ -722,19 +714,6 @@
     </div>
   </div>
 
-  <div class="sticky">
-    <div class="sticky-inner" style="display:flex; gap:10px;">
-      <a class="btn primary" id="tgBottom" href="#" rel="noopener">
-        Telegram
-      </a>
-      <a class="btn" 
-         href="https://instagram.com/followtherabbittour" 
-         target="_blank" 
-         rel="noopener">
-        Instagram
-      </a>
-    </div>
-  </div>
   
 
   <script>
